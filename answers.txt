@@ -1,0 +1,51 @@
+Assignment 2 
+
+Exercise 1: Using fork() in C
+
+The fork() function creates a new process called the child process.
+The parent and child processes run separately.
+getpid() gets the process ID.
+
+
+Exercise 2: Starting Processes in the Background
+
+The sleep command waits for a number of seconds.
+The & symbol runs the process in the background.
+The jobs command shows background processes.
+
+
+Exercise 3: Stopping Processes
+
+The ps command shows running processes.
+The grep command searches for a specific process.
+The kill command stops a process using its PID.
+
+
+Exercise 4: Pausing and Resuming a Process
+
+The kill -STOP command pauses a process.
+The kill -CONT command resumes the process.
+The PID identifies the process.
+
+
+Exercise 5: Role of the Linker
+
+The linker combines two C files into one executable program.
+It connects functions between files.
+In this example, file2.c calls the hello() function from file1.c.
+
+The Job of the Linker:
+
+The linker combines object files and connects functions.
+It creates an executable file that can run.
+
+
+Exercise 6: Role of the Loader
+
+The loader loads the program into memory to run it.
+The ldd command shows the shared libraries used by the program.
+
+The Job of the Loader:
+
+The loader loads the program and its required libraries into memory.
+It prepares the program to start running.
